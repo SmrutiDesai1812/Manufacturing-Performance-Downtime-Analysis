@@ -158,7 +158,7 @@ cd Manufacturing-Performance-Downtime-Analysis
 3. Install the required libraries:
 
 ```bash
-pip install pandas numpy matplotlib notebook
+pip install -r requirements.txt
 ```
 
 4. Launch Jupyter Notebook:
