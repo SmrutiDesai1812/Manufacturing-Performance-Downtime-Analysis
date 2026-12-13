@@ -113,7 +113,7 @@ The results demonstrate that different machines experience different operational
 
 ### 1. Downtime Percentage by Machine
 
-![Downtime Percentage](images/downtime-percentage.png)
+![Downtime Percentage](Images/downtime-percentage.png)
 
 **Key Insight:** Machines s_2 and s_1 recorded the highest downtime percentages of 10.37% and 10.35%, respectively. Machine s_5 recorded the lowest downtime percentage of 3.44%.
 
@@ -123,7 +123,7 @@ The results demonstrate that different machines experience different operational
 
 ### 2. Machine Time Distribution by Operational State
 
-![Operational States](images/operational-states.png)
+![Operational States](Images/operational-states.png)
 
 **Key Insight:** Machine s_5 recorded the highest average production proportion, while s_2 recorded the lowest. Machine s_4 experienced comparatively high performance loss.
 
