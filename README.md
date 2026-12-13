@@ -280,6 +280,16 @@ Manufacturing-Performance-Downtime-Analysis/
 └── requirements.txt
 ```
 
+## Project Files
+
+| File | Description |
+|---|---|
+| [Manufacturing_Analysis.ipynb](./Manufacturing_Analysis.ipynb) | Complete Jupyter Notebook containing data cleaning, exploratory data analysis, visualizations and business insights. |
+| [machine_interval_data.csv](./machine_interval_data.csv) | Interval-level manufacturing machine event dataset. |
+| [machine_hourly_data.csv](./machine_hourly_data.csv) | Hourly aggregated manufacturing machine dataset. |
+| [requirements.txt](./requirements.txt) | Required Python libraries and dependencies. |
+| [Images](./Images/) | All eight analytical visualizations generated during the project. |
+
 
 ## How to Run the Project
 
