@@ -222,12 +222,24 @@ Alarm associations do not necessarily establish the root cause of downtime.
 ```text
 Manufacturing-Performance-Downtime-Analysis/
 │
+├── Images/
+│   ├── alarm-analysis.png
+│   ├── downtime-frequency-duration.png
+│   ├── downtime-percentage.png
+│   ├── hourly-downtime.png
+│   ├── monthly-downtime.png
+│   ├── operational-states.png
+│   ├── state-changes.png
+│   └── state-transitions.png
+│
+├── .gitignore
 ├── Manufacturing_Analysis.ipynb
+├── README.md
 ├── machine_hourly_data.csv
 ├── machine_interval_data.csv
-├── README.md
-└── .gitignore
+└── requirements.txt
 ```
+
 
 ## How to Run the Project
 
