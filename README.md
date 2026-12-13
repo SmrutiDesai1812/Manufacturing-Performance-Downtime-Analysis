@@ -133,7 +133,7 @@ The results demonstrate that different machines experience different operational
 
 ### 3. Monthly Machine Downtime Trends
 
-![Monthly Downtime](images/monthly-downtime.png)
+![Monthly Downtime](Images/monthly-downtime.png)
 
 **Key Insight:** Machine s_1 recorded comparatively high downtime across many months, with a significant peak in July 2021.
 
@@ -145,7 +145,7 @@ Missing monthly observations and differences in recording periods should be cons
 
 ### 4. Average Downtime by Hour of Day
 
-![Hourly Downtime](images/hourly-downtime.png)
+![Hourly Downtime](Images/hourly-downtime.png)
 
 **Key Insight:** Average downtime peaks around 06:00 UTC at approximately 18%.
 
@@ -155,7 +155,7 @@ Missing monthly observations and differences in recording periods should be cons
 
 ### 5. Downtime Frequency and Average Duration
 
-![Downtime Frequency and Duration](images/downtime-frequency-duration.png)
+![Downtime Frequency and Duration](Images/downtime-frequency-duration.png)
 
 **Key Insight:** Machine s_1 recorded the highest downtime event frequency, while s_3 recorded the longest average downtime duration.
 
@@ -165,7 +165,7 @@ Missing monthly observations and differences in recording periods should be cons
 
 ### 6. Top 10 Alarm Codes by Associated Downtime
 
-![Alarm Analysis](images/alarm-analysis.png)
+![Alarm Analysis](Images/alarm-analysis.png)
 
 **Key Insight:** Alarm A_065 was associated with the highest total downtime, followed by A_101 and A_006.
 
@@ -177,7 +177,7 @@ Alarm associations do not necessarily establish the root cause of downtime.
 
 ### 7. Average Operational State Changes by Machine
 
-![Operational State Changes](images/state-changes.png)
+![Operational State Changes](Images/state-changes.png)
 
 **Key Insight:** Machine s_2 recorded the highest average number of operational state changes per recorded hour, followed by s_4.
 
@@ -187,7 +187,7 @@ Alarm associations do not necessarily establish the root cause of downtime.
 
 ### 8. Top 10 Actual Machine State Transitions
 
-![Machine State Transitions](images/state-transitions.png)
+![Machine State Transitions](Images/state-transitions.png)
 
 **Key Insight:** Performance loss to production and production to downtime were the most frequently recorded state transitions.
 
