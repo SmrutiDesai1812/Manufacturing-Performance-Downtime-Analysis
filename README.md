@@ -35,6 +35,46 @@ Contains individual machine events, timestamps, event durations, operational sta
 
 Contains hourly machine summaries, operational state proportions, state transitions, and alarm counts.
 
+
+## Dataset Source & Attribution
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.7071747.svg)](https://doi.org/10.5281/zenodo.7071747)
+
+This project uses the Packaging Industry Anomaly DEtection (PIADE) Dataset, publicly available on Zenodo.
+
+- **Dataset:** Packaging Industry Anomaly DEtection (PIADE)
+- **Source:** [Zenodo](https://zenodo.org/records/7071747)
+- **Published:** September 29, 2022
+- **Version:** 1.0.0
+- **DOI:** 10.5281/zenodo.7071747
+- **License:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+
+### Original Authors
+
+- Diego Tosato
+- Enrico Convento
+- Chiara Masiero
+- Gian Antonio Susto
+- Alessandro Beghi
+
+### Dataset File Mapping
+
+| Original Dataset File | Project File |
+|---|---|
+| raw_data.csv | machine_interval_data.csv |
+| sequences_1h_data.csv | machine_hourly_data.csv |
+
+### Citation
+
+Tosato, D., Convento, E., Masiero, C., Susto, G. A., & Beghi, A. (2022). Packaging Industry Anomaly DEtection (PIADE) Dataset (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.7071747
+
+### Acknowledgment
+
+All credit for the original dataset belongs to its respective authors.
+
+The dataset files have been renamed for clarity. Data cleaning, exploratory analysis, visualizations, business interpretations, and recommendations were developed independently as part of this educational and data analytics portfolio project.
+
+
 ## Tools & Technologies
 
 - Python
