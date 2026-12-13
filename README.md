@@ -108,6 +108,94 @@ The project addresses ten analytical questions:
 
 The results demonstrate that different machines experience different operational challenges, highlighting the importance of machine-specific maintenance strategies.
 
+
+## Data Visualizations & Business Insights
+
+### 1. Downtime Percentage by Machine
+
+![Downtime Percentage](images/downtime-percentage.png)
+
+**Key Insight:** Machines s_2 and s_1 recorded the highest downtime percentages of 10.37% and 10.35%, respectively. Machine s_5 recorded the lowest downtime percentage of 3.44%.
+
+**Business Implication:** Prioritize reliability investigations and maintenance planning for machines s_1 and s_2.
+
+---
+
+### 2. Machine Time Distribution by Operational State
+
+![Operational States](images/operational-states.png)
+
+**Key Insight:** Machine s_5 recorded the highest average production proportion, while s_2 recorded the lowest. Machine s_4 experienced comparatively high performance loss.
+
+**Business Implication:** Investigate performance losses in s_4 and examine potentially transferable operating practices from s_5.
+
+---
+
+### 3. Monthly Machine Downtime Trends
+
+![Monthly Downtime](images/monthly-downtime.png)
+
+**Key Insight:** Machine s_1 recorded comparatively high downtime across many months, with a significant peak in July 2021.
+
+**Business Implication:** Investigate recurring downtime patterns and historical maintenance activities to improve maintenance planning.
+
+Missing monthly observations and differences in recording periods should be considered when interpreting these trends.
+
+---
+
+### 4. Average Downtime by Hour of Day
+
+![Hourly Downtime](images/hourly-downtime.png)
+
+**Key Insight:** Average downtime peaks around 06:00 UTC at approximately 18%.
+
+**Business Implication:** Investigate operating conditions, staffing and maintenance activities during high-downtime hours after confirming the local timezone and production shifts.
+
+---
+
+### 5. Downtime Frequency and Average Duration
+
+![Downtime Frequency and Duration](images/downtime-frequency-duration.png)
+
+**Key Insight:** Machine s_1 recorded the highest downtime event frequency, while s_3 recorded the longest average downtime duration.
+
+**Business Implication:** Develop different maintenance strategies to address frequent interruptions and longer downtime intervals.
+
+---
+
+### 6. Top 10 Alarm Codes by Associated Downtime
+
+![Alarm Analysis](images/alarm-analysis.png)
+
+**Key Insight:** Alarm A_065 was associated with the highest total downtime, followed by A_101 and A_006.
+
+**Business Implication:** Prioritize investigation of these alarm codes using equipment documentation and maintenance records.
+
+Alarm associations do not necessarily establish the root cause of downtime.
+
+---
+
+### 7. Average Operational State Changes by Machine
+
+![Operational State Changes](images/state-changes.png)
+
+**Key Insight:** Machine s_2 recorded the highest average number of operational state changes per recorded hour, followed by s_4.
+
+**Business Implication:** Investigate frequent operational transitions to identify opportunities for improved process stability.
+
+---
+
+### 8. Top 10 Actual Machine State Transitions
+
+![Machine State Transitions](images/state-transitions.png)
+
+**Key Insight:** Performance loss to production and production to downtime were the most frequently recorded state transitions.
+
+**Business Implication:** Investigate production interruptions and recovery from performance loss to improve operational continuity.
+
+---
+
+
 ## Business Recommendations
 
 - Prioritize maintenance and reliability investigations for machines s_1 and s_2.
